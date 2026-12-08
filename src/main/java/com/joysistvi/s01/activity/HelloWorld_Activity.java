@@ -1,4 +1,4 @@
-package com.joysistvi.s01;
+package com.joysistvi.s01.activity;
 
 public class HelloWorld_Activity {
 
